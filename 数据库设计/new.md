@@ -38,3 +38,4 @@ denormalization（反规范化）：
 - Vertical:表结构不一致，增加一次IO能检索的数据条数
 优缺点：
 ![[assets/new/file-20261028111340040.jpg|400]]
+
